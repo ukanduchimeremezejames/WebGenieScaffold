@@ -1,0 +1,114 @@
+##############################################
+# GLOBAL
+##############################################
+*.DS_Store
+*.env
+*.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
+logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+
+##############################################
+# PYTHON / FASTAPI BACKEND
+##############################################
+backend/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.coverage
+backend/coverage.xml
+backend/dist/
+backend/build/
+backend/.env
+backend/.env.*
+
+# Cache + runtime folders
+backend/app/__pycache__/
+backend/app/**/*.pyc
+
+##############################################
+# ALEMBIC
+##############################################
+backend/alembic/__pycache__/
+backend/alembic/versions/*.pyc
+backend/alembic/versions/*.py~ 
+backend/alembic/*.pyc
+
+
+*.sqlite
+*.sqlite3
+
+##############################################
+# NODE / FRONTEND (NEXT.JS)
+##############################################
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Log files
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+##############################################
+# INGESTION PIPELINE
+##############################################
+ingestion/__pycache__/
+ingestion/**/*.pyc
+ingestion/tmp/
+ingestion/cache/
+ingestion/raw_data/
+ingestion/processed/
+ingestion/uploads/
+ingestion/output/
+
+##############################################
+# DOCKER / COMPOSE
+##############################################
+docker/
+docker-data/
+docker-compose.override.yml
+*.pid
+*.seed
+*.bak
+
+##############################################
+# TESTING
+##############################################
+tests/__pycache__/
+backend/tests/__pycache__/
+frontend/tests/__pycache__/
+**/.pytest_cache/
+coverage/
+coverage.xml
+htmlcov/
+
+##############################################
+# LOGS / TEMP / SYSTEM
+##############################################
+*.out
+*.tmp
+tmp/
+temp/
+*.bak
+*.old
+
+##############################################
+# OS GENERATED FILES
+##############################################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
